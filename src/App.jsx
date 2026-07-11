@@ -5,7 +5,7 @@ import About from "./sections/About";
 import Skills from "./sections/Skills";
 import FeaturedProject from "./sections/FeaturedProject";
 import Experience from "./sections/Experience";
-import Contact from "./sections/TempContact";
+import Contact from "./sections/Contact";
 
 function App() {
   return (
